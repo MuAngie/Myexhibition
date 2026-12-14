@@ -174,5 +174,20 @@ window.EXHIBITION_DATA = [
     feelingId: 'zande',
     action: '重看手记',
     theme: 'blue'
+  },
+  {
+    id: 'worlddiamond',
+    visitMonth: '2026-12',
+    name: '环宇璀璨',
+    archiveName: '环宇璀璨 · 大都会艺术博物馆珠宝珍藏展',
+    englishName: 'JEWELRY · THE BODY TRANSFORMED',
+    href: './space12-worlddiamond/index.html',
+    coverImage: './space12-worlddiamond/assets/7188.webp',
+    coverAlt: '明代鲁荒王朱檀墓出土的镶宝石金带饰',
+    tags: ['看展手记', '131 张现场留影'],
+    description: '从端酒的兔子到咬住自己尾巴的银蛇，在上博东馆重看六个单元的珠宝故事。',
+    feelingId: 'worlddiamond',
+    action: '重看珠宝展',
+    theme: 'neutral'
   }
 ];
